@@ -72,15 +72,10 @@ src/
 
 2. **Instalar dependencias:**
    ```bash
-   npm install
+   pnpm install
    ```
 
 3. **Levantar el entorno de desarrollo:**
    ```bash
-   npm run dev
-   ```
-
-4. **Ejecutar los tests:**
-   ```bash
-   npm test
+   pnpm dev
    ```
