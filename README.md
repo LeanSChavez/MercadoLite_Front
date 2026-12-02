@@ -1,6 +1,8 @@
 # MercadoLite — Frontend (React + TypeScript)
 
-> **Nota sobre este repositorio:** Este proyecto es una copia pública del desarrollo realizado en equipo dentro de un repositorio privado universitario para la materia **Algoritmos 3** en la **Universidad Nacional de San Martín (UNSAM)**. Se publica con fines de portfolio para mostrar la arquitectura, el código y las buenas prácticas aplicadas.
+> **Nota sobre este repositorio:** Este proyecto es una copia pública del desarrollo realizado en equipo dentro de un repositorio privado universitario para la materia **Algoritmos 3** en la **Universidad Nacional de San Martín (UNSAM)**. Se publica con fines de portfolio para mostrar la arquitectura, el modelado de dominio y las buenas prácticas aplicadas.
+>
+> 🔗 **Repositorio Frontend:** [MercadoLite_Front](https://github.com/LeanSChavez/MercadoLite_Back)
 
 ---
 
