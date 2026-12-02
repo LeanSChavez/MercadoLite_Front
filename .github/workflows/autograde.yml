@@ -1,0 +1,14 @@
+name: Autograde
+
+on:
+  push:
+    branches: ["main"]
+    tags: ["submit/*"]
+
+jobs:
+  grade:
+    uses: "algo3-unsam/classroom50/.github/workflows/autograde-runner.yaml@main"
+    permissions:
+      contents: write
+      statuses: write
+      pull-requests: write
